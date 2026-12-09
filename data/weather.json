@@ -1,10 +1,10 @@
 {
-  "temp": 15.8,
-  "feels_like": 13.0,
-  "condition": "Light drizzle",
-  "wind_kmh": 15.6,
-  "humidity": 54,
-  "rain_chance": 3,
+  "temp": 17.2,
+  "feels_like": 13.1,
+  "condition": "Overcast",
+  "wind_kmh": 21.5,
+  "humidity": 48,
+  "rain_chance": 0,
   "hourly": [
     {
       "hour": "00:00",
@@ -33,9 +33,9 @@
     },
     {
       "hour": "05:00",
-      "temp": 10.8,
+      "temp": 10.9,
       "condition": "Clear sky"
     }
   ],
-  "updated": "2026-12-08T23:31:41.128345+00:00"
+  "updated": "2026-12-09T07:57:07.466176+00:00"
 }
