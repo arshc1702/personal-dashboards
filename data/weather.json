@@ -1,9 +1,9 @@
 {
-  "temp": 16.6,
-  "feels_like": 16.9,
-  "condition": "Overcast",
-  "wind_kmh": 3.5,
-  "humidity": 77,
+  "temp": 28.3,
+  "feels_like": 29.7,
+  "condition": "Clear sky",
+  "wind_kmh": 2.5,
+  "humidity": 45,
   "rain_chance": 0,
   "hourly": [
     {
@@ -33,9 +33,9 @@
     },
     {
       "hour": "05:00",
-      "temp": 14.2,
+      "temp": 14.4,
       "condition": "Overcast"
     }
   ],
-  "updated": "2026-12-11T21:26:28.409923+00:00"
+  "updated": "2026-12-12T11:21:40.360624+00:00"
 }
