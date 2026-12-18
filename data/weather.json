@@ -1,9 +1,9 @@
 {
-  "temp": 18.0,
-  "feels_like": 16.1,
-  "condition": "Partly cloudy",
-  "wind_kmh": 20.8,
-  "humidity": 48,
+  "temp": 16.4,
+  "feels_like": 13.1,
+  "condition": "Clear sky",
+  "wind_kmh": 19.3,
+  "humidity": 59,
   "rain_chance": 0,
   "hourly": [
     {
@@ -37,5 +37,5 @@
       "condition": "Partly cloudy"
     }
   ],
-  "updated": "2026-12-18T02:18:24.242339+00:00"
+  "updated": "2026-12-18T08:36:47.877151+00:00"
 }
