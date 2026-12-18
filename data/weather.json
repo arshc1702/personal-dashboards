@@ -1,41 +1,41 @@
 {
-  "temp": 14.6,
-  "feels_like": 13.6,
-  "condition": "Partly cloudy",
+  "temp": 14.5,
+  "feels_like": 13.5,
+  "condition": "Overcast",
   "wind_kmh": 8.8,
-  "humidity": 78,
+  "humidity": 79,
   "rain_chance": 0,
   "hourly": [
     {
       "hour": "00:00",
-      "temp": 14.8,
-      "condition": "Mainly clear"
+      "temp": 15.1,
+      "condition": "Partly cloudy"
     },
     {
       "hour": "01:00",
-      "temp": 14.8,
+      "temp": 15.0,
       "condition": "Mainly clear"
     },
     {
       "hour": "02:00",
-      "temp": 14.6,
-      "condition": "Partly cloudy"
+      "temp": 14.7,
+      "condition": "Mainly clear"
     },
     {
       "hour": "03:00",
-      "temp": 14.5,
-      "condition": "Overcast"
+      "temp": 14.4,
+      "condition": "Mainly clear"
     },
     {
       "hour": "04:00",
-      "temp": 14.4,
-      "condition": "Overcast"
+      "temp": 14.2,
+      "condition": "Partly cloudy"
     },
     {
       "hour": "05:00",
-      "temp": 14.4,
+      "temp": 14.0,
       "condition": "Overcast"
     }
   ],
-  "updated": "2026-12-18T15:20:24.011375+00:00"
+  "updated": "2026-12-18T19:56:05.947446+00:00"
 }
