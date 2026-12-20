@@ -1,9 +1,9 @@
 {
-  "temp": 16.9,
-  "feels_like": 17.6,
+  "temp": 16.8,
+  "feels_like": 17.7,
   "condition": "Clear sky",
-  "wind_kmh": 3.8,
-  "humidity": 83,
+  "wind_kmh": 1.9,
+  "humidity": 82,
   "rain_chance": 0,
   "hourly": [
     {
@@ -23,19 +23,19 @@
     },
     {
       "hour": "03:00",
-      "temp": 16.8,
+      "temp": 16.7,
       "condition": "Clear sky"
     },
     {
       "hour": "04:00",
-      "temp": 16.5,
+      "temp": 16.3,
       "condition": "Clear sky"
     },
     {
       "hour": "05:00",
-      "temp": 16.3,
+      "temp": 16.1,
       "condition": "Clear sky"
     }
   ],
-  "updated": "2026-12-20T15:51:11.091877+00:00"
+  "updated": "2026-12-20T19:47:17.006723+00:00"
 }
