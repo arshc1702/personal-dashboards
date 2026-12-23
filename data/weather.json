@@ -1,41 +1,41 @@
 {
-  "temp": 18.1,
-  "feels_like": 16.5,
-  "condition": "Drizzle",
-  "wind_kmh": 20.2,
-  "humidity": 77,
+  "temp": 15.5,
+  "feels_like": 11.7,
+  "condition": "Light drizzle",
+  "wind_kmh": 27.9,
+  "humidity": 74,
   "rain_chance": 100,
   "hourly": [
     {
-      "hour": "12:00",
-      "temp": 18.1,
+      "hour": "18:00",
+      "temp": 15.5,
+      "condition": "Light drizzle"
+    },
+    {
+      "hour": "19:00",
+      "temp": 14.8,
       "condition": "Drizzle"
     },
     {
-      "hour": "13:00",
-      "temp": 16.6,
-      "condition": "Dense drizzle"
+      "hour": "20:00",
+      "temp": 13.4,
+      "condition": "Thunderstorm"
     },
     {
-      "hour": "14:00",
-      "temp": 16.1,
-      "condition": "Drizzle"
+      "hour": "21:00",
+      "temp": 13.7,
+      "condition": "Light drizzle"
     },
     {
-      "hour": "15:00",
-      "temp": 16.0,
-      "condition": "Drizzle"
+      "hour": "22:00",
+      "temp": 13.9,
+      "condition": "Partly cloudy"
     },
     {
-      "hour": "16:00",
-      "temp": 16.2,
-      "condition": "Drizzle"
-    },
-    {
-      "hour": "17:00",
-      "temp": 15.6,
+      "hour": "23:00",
+      "temp": 13.2,
       "condition": "Light drizzle"
     }
   ],
-  "updated": "2026-12-23T01:08:59.912039+00:00"
+  "updated": "2026-12-23T07:14:05.681509+00:00"
 }
