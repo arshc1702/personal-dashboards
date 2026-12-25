@@ -1,9 +1,9 @@
 {
-  "temp": 18.1,
-  "feels_like": 17.3,
-  "condition": "Overcast",
-  "wind_kmh": 17.1,
-  "humidity": 65,
+  "temp": 18.6,
+  "feels_like": 16.4,
+  "condition": "Clear sky",
+  "wind_kmh": 23.0,
+  "humidity": 73,
   "rain_chance": 0,
   "hourly": [
     {
@@ -37,5 +37,5 @@
       "condition": "Clear sky"
     }
   ],
-  "updated": "2026-12-25T00:32:08.257384+00:00"
+  "updated": "2026-12-25T06:59:23.828467+00:00"
 }
