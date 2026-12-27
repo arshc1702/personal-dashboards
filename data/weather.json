@@ -1,10 +1,10 @@
 {
-  "temp": 24.4,
-  "feels_like": 28.3,
-  "condition": "Light drizzle",
-  "wind_kmh": 4.9,
-  "humidity": 63,
-  "rain_chance": 18,
+  "temp": 22.7,
+  "feels_like": 24.0,
+  "condition": "Clear sky",
+  "wind_kmh": 9.5,
+  "humidity": 72,
+  "rain_chance": 15,
   "hourly": [
     {
       "hour": "00:00",
@@ -37,5 +37,5 @@
       "condition": "Fog"
     }
   ],
-  "updated": "2026-12-27T00:46:09.278784+00:00"
+  "updated": "2026-12-27T06:51:16.784142+00:00"
 }
