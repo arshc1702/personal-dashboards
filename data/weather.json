@@ -1,10 +1,10 @@
 {
-  "temp": 18.3,
-  "feels_like": 16.1,
+  "temp": 15.0,
+  "feels_like": 12.3,
   "condition": "Light drizzle",
-  "wind_kmh": 13.3,
-  "humidity": 54,
-  "rain_chance": 23,
+  "wind_kmh": 19.5,
+  "humidity": 74,
+  "rain_chance": 74,
   "hourly": [
     {
       "hour": "00:00",
@@ -37,5 +37,5 @@
       "condition": "Overcast"
     }
   ],
-  "updated": "2026-12-30T00:36:42.206885+00:00"
+  "updated": "2026-12-30T07:19:16.395087+00:00"
 }
