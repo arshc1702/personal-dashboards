@@ -1,41 +1,41 @@
 {
-  "temp": 11.4,
-  "feels_like": 9.3,
-  "condition": "Clear sky",
-  "wind_kmh": 10.2,
-  "humidity": 76,
-  "rain_chance": 0,
+  "temp": 15.5,
+  "feels_like": 13.3,
+  "condition": "Overcast",
+  "wind_kmh": 12.1,
+  "humidity": 62,
+  "rain_chance": 1,
   "hourly": [
     {
-      "hour": "04:00",
+      "hour": "00:00",
+      "temp": 13.8,
+      "condition": "Mainly clear"
+    },
+    {
+      "hour": "01:00",
+      "temp": 13.0,
+      "condition": "Clear sky"
+    },
+    {
+      "hour": "02:00",
+      "temp": 12.0,
+      "condition": "Clear sky"
+    },
+    {
+      "hour": "03:00",
       "temp": 11.4,
       "condition": "Clear sky"
     },
     {
+      "hour": "04:00",
+      "temp": 11.1,
+      "condition": "Clear sky"
+    },
+    {
       "hour": "05:00",
-      "temp": 11.2,
-      "condition": "Clear sky"
-    },
-    {
-      "hour": "06:00",
-      "temp": 11.0,
-      "condition": "Clear sky"
-    },
-    {
-      "hour": "07:00",
-      "temp": 11.6,
-      "condition": "Mainly clear"
-    },
-    {
-      "hour": "08:00",
-      "temp": 13.0,
-      "condition": "Mainly clear"
-    },
-    {
-      "hour": "09:00",
-      "temp": 14.8,
+      "temp": 10.9,
       "condition": "Mainly clear"
     }
   ],
-  "updated": "2026-12-31T17:10:54.948144+00:00"
+  "updated": "2026-12-31T22:39:45.613014+00:00"
 }
