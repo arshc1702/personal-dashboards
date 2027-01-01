@@ -1,10 +1,10 @@
 {
-  "temp": 19.0,
-  "feels_like": 19.4,
+  "temp": 16.9,
+  "feels_like": 16.1,
   "condition": "Clear sky",
-  "wind_kmh": 11.7,
-  "humidity": 55,
-  "rain_chance": 23,
+  "wind_kmh": 9.3,
+  "humidity": 72,
+  "rain_chance": 0,
   "hourly": [
     {
       "hour": "00:00",
@@ -37,5 +37,5 @@
       "condition": "Clear sky"
     }
   ],
-  "updated": "2027-01-01T03:15:25.323806+00:00"
+  "updated": "2027-01-01T11:38:31.787808+00:00"
 }
